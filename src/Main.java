@@ -3,7 +3,7 @@ public class Main{
        System.out.println("Hello,team");
    }
        static String greet(String name){
-           return "Hello, " +name;
+           return "Hi , " +name;
        }
     }
 
